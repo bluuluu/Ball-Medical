@@ -1,0 +1,22 @@
+<resources>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="e_mail">Email</string>
+    <string name="password">Password-Minimum 6 Characters</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="doctor">Doctor</string>
+    <string name="patient">Patient</string>
+    <string name="app_name">App</string>
+
+    <string name="phone_number">Phone Number</string>
+    <string name="employee_id">Employee ID</string>
+    <string name="healthcard_number">Health Card Number</string>
+    <string name="select_menu">Speciality</string>
+    <string name="address">Address</string>
+    <string name="sign_in">Sign in</string>
+    <string name="email">Email</string>
+    <string name="or">Or</string>
+    <string name="log_off">Log Off</string>
+    <string name="appointments">Appointments</string>
+</resources>
